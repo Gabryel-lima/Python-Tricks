@@ -27,3 +27,5 @@ Resumo da classe `Conta`
 - `depositar(valor)`, `sacar(valor)`: operações básicas para modificar o saldo (com validação).
 - Métodos especiais: comparações, aritmética, transformações unárias, gerenciador de contexto (`with`), cópia, hashing, etc.
 
+# Licença
+[MIT License](./LICENSE) - veja o arquivo LICENSE para detalhes.
